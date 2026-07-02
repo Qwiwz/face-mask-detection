@@ -1,0 +1,382 @@
+[
+  {
+    "timestamp": "2026-07-01T15:35:03.215169",
+    "image_name": "188.jpg",
+    "approach": "classification",
+    "prediction": "incorrect",
+    "confidence": 0.821291983127594,
+    "probabilities": [
+      0.17124025523662567,
+      0.821291983127594,
+      0.007467806339263916
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:35:40.814931",
+    "image_name": "964.jpg",
+    "approach": "classification",
+    "prediction": "incorrect",
+    "confidence": 0.9089246392250061,
+    "probabilities": [
+      0.08781417459249496,
+      0.9089246392250061,
+      0.0032611810602247715
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:35:54.631503",
+    "image_name": "785.jpg",
+    "approach": "classification",
+    "prediction": "incorrect",
+    "confidence": 0.590368390083313,
+    "probabilities": [
+      0.40136829018592834,
+      0.590368390083313,
+      0.008263354189693928
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:36:09.664014",
+    "image_name": "83.jpg",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.8881116509437561,
+    "probabilities": [
+      0.8881116509437561,
+      0.06001006066799164,
+      0.05187826603651047
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:36:20.727244",
+    "image_name": "83.jpg",
+    "approach": "detection",
+    "num_faces": 0,
+    "predictions": [],
+    "confidences": []
+  },
+  {
+    "timestamp": "2026-07-01T15:36:26.677156",
+    "image_name": "85.jpg",
+    "approach": "detection",
+    "num_faces": 0,
+    "predictions": [],
+    "confidences": []
+  },
+  {
+    "timestamp": "2026-07-01T15:36:29.858994",
+    "image_name": "85.jpg",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.8734297752380371,
+    "probabilities": [
+      0.8734297752380371,
+      0.05870352312922478,
+      0.0678667277097702
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:36:33.272109",
+    "image_name": "85.jpg",
+    "approach": "classification",
+    "prediction": "none",
+    "confidence": 0.43068310618400574,
+    "probabilities": [
+      0.3415752947330475,
+      0.227741539478302,
+      0.43068310618400574
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:36:38.228400",
+    "image_name": "85.jpg",
+    "approach": "classification",
+    "prediction": "none",
+    "confidence": 0.9918593764305115,
+    "probabilities": [
+      0.002974526723846793,
+      0.005166050046682358,
+      0.9918593764305115
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:36:40.843426",
+    "image_name": "85.jpg",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.9541667103767395,
+    "probabilities": [
+      0.9541667103767395,
+      0.029397983103990555,
+      0.016435345634818077
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:36:43.935617",
+    "image_name": "85.jpg",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.4800834655761719,
+    "probabilities": [
+      0.4800834655761719,
+      0.11318517476320267,
+      0.4067313075065613
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:36:46.769180",
+    "image_name": "85.jpg",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.8734297752380371,
+    "probabilities": [
+      0.8734297752380371,
+      0.05870352312922478,
+      0.0678667277097702
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:38:24.509034",
+    "image_name": "maksssksksss10.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.9664557576179504,
+    "probabilities": [
+      0.9664557576179504,
+      0.016423707827925682,
+      0.01712048053741455
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:38:35.168876",
+    "image_name": "maksssksksss11.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.7331985831260681,
+    "probabilities": [
+      0.7331985831260681,
+      0.0339345745742321,
+      0.23286688327789307
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:38:48.516418",
+    "image_name": "maksssksksss11.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.7331985831260681,
+    "probabilities": [
+      0.7331985831260681,
+      0.0339345745742321,
+      0.23286688327789307
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:38:50.371057",
+    "image_name": "maksssksksss11.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.7331985831260681,
+    "probabilities": [
+      0.7331985831260681,
+      0.0339345745742321,
+      0.23286688327789307
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:38:51.568113",
+    "image_name": "maksssksksss11.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.7331985831260681,
+    "probabilities": [
+      0.7331985831260681,
+      0.0339345745742321,
+      0.23286688327789307
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:38:54.533536",
+    "image_name": "maksssksksss11.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.7331985831260681,
+    "probabilities": [
+      0.7331985831260681,
+      0.0339345745742321,
+      0.23286688327789307
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:38:58.987615",
+    "image_name": "maksssksksss11.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.7331985831260681,
+    "probabilities": [
+      0.7331985831260681,
+      0.0339345745742321,
+      0.23286688327789307
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:39:02.138166",
+    "image_name": "maksssksksss11.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.7331985831260681,
+    "probabilities": [
+      0.7331985831260681,
+      0.0339345745742321,
+      0.23286688327789307
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:39:04.668660",
+    "image_name": "maksssksksss11.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.7331985831260681,
+    "probabilities": [
+      0.7331985831260681,
+      0.0339345745742321,
+      0.23286688327789307
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:39:09.664415",
+    "image_name": "maksssksksss11.png",
+    "approach": "detection",
+    "num_faces": 3,
+    "predictions": [
+      "correct",
+      "correct",
+      "correct"
+    ],
+    "confidences": [
+      0.5645791888237,
+      0.8690399527549744,
+      0.9207749962806702
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:39:16.825661",
+    "image_name": "maksssksksss145.png",
+    "approach": "detection",
+    "num_faces": 0,
+    "predictions": [],
+    "confidences": []
+  },
+  {
+    "timestamp": "2026-07-01T15:39:22.190388",
+    "image_name": "maksssksksss496.png",
+    "approach": "detection",
+    "num_faces": 1,
+    "predictions": [
+      "correct"
+    ],
+    "confidences": [
+      0.6647084951400757
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:39:28.070792",
+    "image_name": "maksssksksss830.png",
+    "approach": "detection",
+    "num_faces": 0,
+    "predictions": [],
+    "confidences": []
+  },
+  {
+    "timestamp": "2026-07-01T15:39:30.662448",
+    "image_name": "maksssksksss830.png",
+    "approach": "classification",
+    "prediction": "incorrect",
+    "confidence": 0.9328638911247253,
+    "probabilities": [
+      0.06433676928281784,
+      0.9328638911247253,
+      0.002799352165311575
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T15:39:35.707109",
+    "image_name": "maksssksksss832.png",
+    "approach": "classification",
+    "prediction": "incorrect",
+    "confidence": 0.6965407729148865,
+    "probabilities": [
+      0.2935293912887573,
+      0.6965407729148865,
+      0.009929805062711239
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T17:45:13.545520",
+    "image_name": "maksssksksss496.png",
+    "approach": "classification",
+    "prediction": "incorrect",
+    "confidence": 0.8736069202423096,
+    "probabilities": [
+      0.10663682222366333,
+      0.8736069202423096,
+      0.019756285473704338
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T17:45:25.750142",
+    "image_name": "maksssksksss4.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.9303401112556458,
+    "probabilities": [
+      0.9303401112556458,
+      0.010105441324412823,
+      0.05955445393919945
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T17:45:43.456382",
+    "image_name": "maksssksksss452.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.9310378432273865,
+    "probabilities": [
+      0.9310378432273865,
+      0.026730002835392952,
+      0.04223218932747841
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T17:45:49.989254",
+    "image_name": "maksssksksss452.png",
+    "approach": "detection",
+    "num_faces": 0,
+    "predictions": [],
+    "confidences": []
+  },
+  {
+    "timestamp": "2026-07-01T17:45:54.584850",
+    "image_name": "maksssksksss452.png",
+    "approach": "classification",
+    "prediction": "correct",
+    "confidence": 0.9310378432273865,
+    "probabilities": [
+      0.9310378432273865,
+      0.026730002835392952,
+      0.04223218932747841
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T17:46:06.424655",
+    "image_name": "maksssksksss482.png",
+    "approach": "classification",
+    "prediction": "none",
+    "confidence": 0.9774248600006104,
+    "probabilities": [
+      0.020522931590676308,
+      0.0020521755795925856,
+      0.9774248600006104
+    ]
+  }
+]

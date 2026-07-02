@@ -1,0 +1,27 @@
+{
+  "resnet50": {
+    "accuracy": 0.8984375,
+    "inference_time_ms": 5.487415790557861,
+    "params_m": 23.514179
+  },
+  "vgg16": {
+    "accuracy": 0.890625,
+    "inference_time_ms": 6.761379241943359,
+    "params_m": 134.272835
+  },
+  "mobilenetv2": {
+    "accuracy": 0.828125,
+    "inference_time_ms": 5.742647647857666,
+    "params_m": 2.227715
+  },
+  "efficientnet_b0": {
+    "accuracy": 0.8125,
+    "inference_time_ms": 7.982361316680907,
+    "params_m": 4.011391
+  },
+  "vit": {
+    "accuracy": 0.90625,
+    "inference_time_ms": 6.982266902923584,
+    "params_m": 85.800963
+  }
+}
